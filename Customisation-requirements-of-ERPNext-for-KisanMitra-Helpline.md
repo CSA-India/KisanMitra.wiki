@@ -1,4 +1,4 @@
-**Below are some of the basic needs we have for us to kick start using ERPNext at earliest : **
+# **Below are some of the basic needs we have for us to kick start using ERPNext at earliest :** 
 * Clean Interface & Important markers like Color Shades etc for pointing out point of action in TODO's and Issues, and also gather TODO's for each case together.
 * Pop up for call notification & Integration. Current system we have is Exotel Integrated to Vtiger. You can see what is built currently here. Also Exotel API are here
 * Sms Integration in workflows based on Issue or TODO assignment. We are currently using SMS99 services, but we would try to shift to TextLocal or some other services.
@@ -6,7 +6,7 @@
   * I have attached a dump file of 946 cases and all details, which you can refer to for now. I will try to work on a better export data set. 
   * I have also given access to unmesh@mntechnique.com email id for Vtiger, so that he can have a look of the whole system what we are currently using.
 
-**A few more things we need to work as soon as basic version is out are below : **
+**A few more things we need to work as soon as basic version is out are below :**
 
 * Login via Mobile number and not email (As per our discussion we understand that there is a an issue in Git for this and should be on the floor in near future)
 * SLA's for TODO's or Issues, to make sure priority cases if not done in time are escalated and followed up.
